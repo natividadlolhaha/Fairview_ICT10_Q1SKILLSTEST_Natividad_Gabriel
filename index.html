@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Food Ordering Systemas</title>
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100">
+
+  <div class="container">
+    <div class="mx-auto" style="max-width: 600px;">
+      <h3 class="mb-3 text-center">Customer Details</h3>
+
+      <input id="name" type="text" class="form-control mb-3" placeholder="Enter your name">
+      <input id="address" type="text" class="form-control mb-3" placeholder="Enter your address">
+      <input id="phonenumber" type="number" class="form-control mb-3" placeholder="Enter your phone number">
+
+      <div class="menu-list mb-3">
+        <h5>Menu</h5>
+        <div><input type="checkbox" id="shoyuramen" value="Shoyu Ramen"> Shoyu Ramen - 199.00</div>
+        <div><input type="checkbox" id="misoramen" value="Miso Ramen"> Miso Ramen - 220.00</div>
+        <div><input type="checkbox" id="porktonkotsuramen" value="Pork Tonkotsu Ramen"> Pork Tonkotsu Ramen - 250.00</div>
+        <div><input type="checkbox" id="spicyramen" value="Spicy Ramen"> Spicy Ramen - 230.00</div>
+        <div><input type="checkbox" id="tantanmen" value="Tantanmen"> Tantanmen - 180.00</div>
+      </div>
+
+      <button class="btn btn-primary w-100 mb-3" py-click="confirmorder">Confirm Order</button>
+      <pre id="output">Waiting for input...</pre>
+    </div>
+  </div>
+  <script type="py" src="main.py"></script>
+</body>
+</html>
